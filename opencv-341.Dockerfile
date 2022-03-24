@@ -62,3 +62,4 @@ RUN apt-get update && apt-get upgrade \
                && rm -rf ../../opencv-3.4.1 ../../opencv_contrib-3.4.1
 
 RUN [ "cross-build-end" ]  
+

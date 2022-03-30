@@ -660,3 +660,4 @@ From there, you'll be able to debug, place any trace in your main container and 
 This example is complete and shows how to create a complex container, with compiling some modules, adding custom code, connecting to Azure IoT Hub as well as Azure Blob Storage.
 
 Note: after finishing to write the code, deploy the code on my device, I found a more complete example. You'll be able to access it [from here](https://azure.microsoft.com/en-us/resources/samples/custom-vision-service-iot-edge-raspberry-pi/). The philosophy is the same. So enjoy the example as well!
+
